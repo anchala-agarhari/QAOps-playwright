@@ -12,6 +12,7 @@ test("Add to cart", async ({ page }) => {
   await page.locator(".react-calendar__navigation__prev-button").dblclick();
 
   await page.getByText("2001").nth(1).click();
+  //calendr change
 
   await page
     .locator(".react-calendar__tile.react-calendar__year-view__months__month")
